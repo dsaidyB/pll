@@ -1,0 +1,7 @@
+ngspice: ** ngspice-42 : Circuit level simulation program
+xschem: Warning: PDK_ROOT env. var. not found or empty, trying to find a pdk install
+magic: 8.3.573
+netgen: Netgen 1.5.314 compiled on Tue Jan  6 11:16:30 AM EST 2026
+klayout: KLayout 0.30.5
+pdk dir: /usr/local/share/pdk/gf180mcuD
+xschem: XSCHEM V3.4.4

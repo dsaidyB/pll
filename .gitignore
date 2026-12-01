@@ -1,0 +1,7 @@
+*.raw
+*.log
+simulations/
+drc_run/
+*.ext
+*.sim
+*.out
