@@ -1,0 +1,25 @@
+* NGSPICE file created from vco_stage.ext - technology: gf180mcuD
+
+.subckt pfet_03v3_QZA9KU a_n188_n334# a_100_n334# a_n100_n378# w_n274_n464#
+X0 a_100_n334# a_n100_n378# a_n188_n334# w_n274_n464# pfet_03v3 ad=1.364p pd=7.08u as=1.364p ps=7.08u w=3.1u l=1u
+.ends
+
+.subckt nfet_03v3_P43SM9 a_n100_n155# a_n188_n63# a_100_n63# VSUBS
+X0 a_100_n63# a_n100_n155# a_n188_n63# VSUBS nfet_03v3 ad=0.3828p pd=2.62u as=0.3828p ps=2.62u w=0.87u l=1u
+.ends
+
+.subckt pfet_03v3_E3N5YN a_28_n226# a_n116_n179# w_n202_n404# a_n36_n318#
+X0 a_28_n226# a_n36_n318# a_n116_n179# w_n202_n404# pfet_03v3 ad=1.06945p pd=5.88u as=1.06945p ps=5.88u w=2.5u l=0.28u
+.ends
+
+.subckt nfet_03v3_YCKBK9 a_n36_96# a_28_n124# a_n116_n107# VSUBS
+X0 a_28_n124# a_n36_96# a_n116_n107# VSUBS nfet_03v3 ad=0.42895p pd=2.88u as=0.42895p ps=2.88u w=1u l=0.28u
+.ends
+
+.subckt vco_stage vss v_bias_n in out vdd v_bias_p
+XMPS m1_n180_1800# vdd v_bias_p vdd pfet_03v3_QZA9KU
+XMNS v_bias_n m1_n320_480# vss vss nfet_03v3_P43SM9
+XMPI out m1_n180_1800# vdd in pfet_03v3_E3N5YN
+XMNI in out m1_n320_480# vss nfet_03v3_YCKBK9
+.ends
+

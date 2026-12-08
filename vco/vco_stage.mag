@@ -1,0 +1,70 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1796770363
+<< nwell >>
+rect 280 2260 820 2860
+<< psubdiff >>
+rect 400 600 560 640
+rect 400 520 440 600
+rect 520 520 560 600
+rect 400 480 560 520
+<< nsubdiff >>
+rect 440 2600 600 2640
+rect 440 2520 480 2600
+rect 560 2520 600 2600
+rect 440 2480 600 2520
+<< psubdiffcont >>
+rect 440 520 520 600
+<< nsubdiffcont >>
+rect 480 2520 560 2600
+<< metal1 >>
+rect -40 2900 140 3020
+rect 180 2600 580 2620
+rect -180 2020 -80 2560
+rect 180 2520 480 2600
+rect 560 2520 580 2600
+rect 180 2500 580 2520
+rect -180 1800 0 2020
+rect 100 1720 400 1880
+rect 0 1020 100 1540
+rect 300 940 400 1720
+rect -320 820 0 920
+rect 100 840 400 940
+rect -320 640 -220 820
+rect -320 480 -80 640
+rect 180 600 540 620
+rect 180 520 440 600
+rect 520 520 540 600
+rect 180 500 540 520
+rect -40 320 140 440
+use nfet_03v3_YCKBK9  MNI
+timestamp 1796662708
+transform 1 0 50 0 1 912
+box -140 -192 140 192
+use nfet_03v3_P43SM9  MNS
+timestamp 1796662708
+transform 1 0 52 0 1 539
+box -212 -179 212 179
+use pfet_03v3_E3N5YN  MPI
+timestamp 1796662708
+transform 1 0 52 0 1 1794
+box -202 -404 202 404
+use pfet_03v3_QZA9KU  MPS
+timestamp 1796662708
+transform 1 0 54 0 1 2584
+box -274 -464 274 464
+<< labels >>
+rlabel metal1 300 2540 380 2580 0 vdd
+port 5 nsew
+rlabel metal1 280 540 360 580 0 vss
+port 1 nsew
+rlabel metal1 20 1260 80 1320 0 in
+port 3 nsew
+rlabel metal1 320 1260 380 1320 0 out
+port 4 nsew
+rlabel metal1 -20 2920 120 2940 0 v_bias_p
+port 6 nsew
+rlabel metal1 -20 400 120 440 0 v_bias_n
+port 2 nsew
+<< end >>
