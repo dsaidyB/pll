@@ -1,0 +1,44 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1796885261
+<< nwell >>
+rect -274 -464 274 464
+<< pmos >>
+rect -100 -286 100 334
+<< pdiff >>
+rect -175 275 -100 334
+rect -188 262 -100 275
+rect -188 -214 -175 262
+rect -129 -214 -100 262
+rect -188 -227 -100 -214
+rect -175 -286 -100 -227
+rect 100 275 175 334
+rect 100 262 188 275
+rect 100 -214 129 262
+rect 175 -214 188 262
+rect 100 -227 188 -214
+rect 100 -286 175 -227
+<< pdiffc >>
+rect -175 -214 -129 262
+rect 129 -214 175 262
+<< polysilicon >>
+rect -100 334 100 378
+rect -100 -319 100 -286
+rect -100 -365 -87 -319
+rect 87 -365 100 -319
+rect -100 -378 100 -365
+<< polycontact >>
+rect -87 -365 87 -319
+<< metal1 >>
+rect -175 262 -129 273
+rect -175 -225 -129 -214
+rect 129 262 175 273
+rect 129 -225 175 -214
+rect -98 -365 -87 -319
+rect 87 -365 98 -319
+<< properties >>
+string gencell pfet_03v3
+string library gf180mcu
+string parameters w 3.1 l 1 m 1 nf 1 diffcov 80 polycov 100 guard 0 glc 0 grc 0 gtc 0 gbc 0 tbcov 100 rlcov 100 topc 0 botc 1 poverlap 0 doverlap 0 lmin 0.28 wmin 0.22 class mosfet full_metal 0 compatible {pfet_03v3 pfet_05v0 pfet_06v0}
+<< end >>
