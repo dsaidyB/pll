@@ -1,0 +1,83 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1796934189
+<< error_p >>
+rect -194 109 -183 155
+rect -34 109 -23 155
+rect 126 109 137 155
+<< pwell >>
+rect -300 -192 300 192
+<< nmos >>
+rect -188 -124 -132 76
+rect -28 -124 28 76
+rect 132 -124 188 76
+<< ndiff >>
+rect -263 59 -188 76
+rect -276 46 -188 59
+rect -276 -94 -263 46
+rect -217 -94 -188 46
+rect -276 -107 -188 -94
+rect -263 -124 -188 -107
+rect -132 46 -28 76
+rect -132 -94 -103 46
+rect -57 -94 -28 46
+rect -132 -124 -28 -94
+rect 28 46 132 76
+rect 28 -94 57 46
+rect 103 -94 132 46
+rect 28 -124 132 -94
+rect 188 59 263 76
+rect 188 46 276 59
+rect 188 -94 217 46
+rect 263 -94 276 46
+rect 188 -107 276 -94
+rect 188 -124 263 -107
+<< ndiffc >>
+rect -263 -94 -217 46
+rect -103 -94 -57 46
+rect 57 -94 103 46
+rect 217 -94 263 46
+<< polysilicon >>
+rect -196 155 -124 168
+rect -196 109 -183 155
+rect -137 109 -124 155
+rect -196 96 -124 109
+rect -36 155 36 168
+rect -36 109 -23 155
+rect 23 109 36 155
+rect -36 96 36 109
+rect 124 155 196 168
+rect 124 109 137 155
+rect 183 109 196 155
+rect 124 96 196 109
+rect -188 76 -132 96
+rect -28 76 28 96
+rect 132 76 188 96
+rect -188 -168 -132 -124
+rect -28 -168 28 -124
+rect 132 -168 188 -124
+<< polycontact >>
+rect -183 109 -137 155
+rect -23 109 23 155
+rect 137 109 183 155
+<< metal1 >>
+rect -194 109 -183 155
+rect -137 109 -126 155
+rect -34 109 -23 155
+rect 23 109 34 155
+rect 126 109 137 155
+rect 183 109 194 155
+rect -263 46 -217 57
+rect -263 -105 -217 -94
+rect -103 46 -57 57
+rect -103 -105 -57 -94
+rect 57 46 103 57
+rect 57 -105 103 -94
+rect 217 46 263 57
+rect 217 -105 263 -94
+<< properties >>
+string gencell nfet_03v3
+string library gf180mcu
+string parameters w 1 l 0.280 m 1 nf 3 diffcov 80 polycov 100 guard 0 glc 0 grc 0 gtc 0 gbc 0 tbcov 100 rlcov 100 topc 1 botc 0 poverlap 0 doverlap 1 lmin 0.28 wmin 0.22 class mosfet full_metal 0 compatible {nfet_03v3 nfet_05v0 nfet_06v0 nfet_06v0_nvt}
+<< end >>

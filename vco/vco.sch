@@ -13,7 +13,9 @@ T {Voltage controlled current setting + and current mirrors
 V-to-I converter: degenerated NMOS (Rs) + floor current -> mirrors -> V_bias_p / V_bias_n} -570 -360 0 0 0.4 0.4 {}
 T {5-stage current-starved ring oscillator} -490 600 0 0 0.4 0.4 {}
 T {Output buffer (tapered inverters: 1x, 3x)} 860 590 0 0 0.4 0.4 {}
-T {MOS decap ~10 pF (vdd to vss)
+T {(removed as this will go in top layout)
+
+MOS decap ~10 pF (vdd to vss)
 20 x NMOS, each W=10u L=10u (100 um2, ~0.5 pF)
 total 2000 um2 x ~5 fF/um2 = ~10 pF
 gate = vdd; source, drain, body = vss} 640 -130 0 0 0.4 0.4 {}
@@ -203,20 +205,6 @@ N 1150 440 1150 460 {
 lab=vco_out}
 N 1150 450 1250 450 {
 lab=vco_out}
-N 530 -40 530 -20 {
-lab=vss}
-N 530 -20 560 -20 {
-lab=vss}
-N 560 -40 560 -20 {
-lab=vss}
-N 590 -40 590 -20 {
-lab=vss}
-N 560 -20 590 -20 {
-lab=vss}
-N 560 -20 560 30 {
-lab=vss}
-N 560 -130 560 -80 {
-lab=vdd}
 C {symbols/nfet_03v3.sym} 20 0 0 1 {name=M5
 L=1u
 W=0.87u
@@ -393,19 +381,3 @@ C {lab_pin.sym} 970 540 0 0 {name=p39 sig_type=std_logic lab=vss}
 C {lab_pin.sym} 1150 540 0 0 {name=p40 sig_type=std_logic lab=vss}
 C {lab_pin.sym} 710 530 0 0 {name=p41 sig_type=std_logic lab=vss}
 C {opin.sym} 1250 450 0 0 {name=p42 lab=vco_out}
-C {symbols/nfet_03v3.sym} 560 -60 1 0 {name=M1
-L=10u
-W=10u
-nf=1
-m=20
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=nfet_03v3
-spiceprefix=X
-}
-C {lab_pin.sym} 560 30 0 1 {name=p22 sig_type=std_logic lab=vss}
-C {lab_pin.sym} 560 -130 0 1 {name=p25 sig_type=std_logic lab=vdd}

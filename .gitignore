@@ -5,3 +5,4 @@ drc_run/
 *.ext
 *.sim
 *.out
+drc_*/
